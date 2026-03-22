@@ -1,0 +1,22 @@
+{
+  "name": "projectpulse",
+  "version": "1.0.0",
+  "description": "Persistent project memory MCP server — queryable index across AI coding sessions",
+  "type": "module",
+  "main": "src/server.js",
+  "bin": {
+    "projectpulse": "./src/server.js"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "ingest": "node src/ingest.js",
+    "dashboard": "node src/dashboard.js"
+  },
+  "keywords": ["mcp", "project-memory", "claude-code", "ai-coding", "session-memory"],
+  "author": "Ian Handy",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "better-sqlite3": "^11.8.1"
+  }
+}
